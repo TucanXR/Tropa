@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tropa da Turquia — Site Oficial</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#070709;
+ --panel:#0f1118;
+ --line:#23252f;
+ --text:#ffffff;
+ --muted:#b8b8c7;
+ --red:#e11d2e;
+ --red2:#ff4d4d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;font-family:Inter,system-ui;background:radial-gradient(circle at top,#1a0a0a,#070709 65%);color:var(--text)}
+
+header{
+ position:relative;
+ padding:90px 24px 70px;
+ text-align:center;
+ background:linear-gradient(180deg,#2a0f14,#070709);
+ overflow:hidden
+}
+header::after{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(135deg,transparent,rgba(225,29,46,.25));
+ pointer-events:none
+}
+
+.flag{
+ width:260px;height:170px;margin:0 auto 30px;
+ border-radius:16px;position:relative;
+ background:#e11d2e;
+ box-shadow:0 40px 120px rgba(0,0,0,.7)
+}
+.flag::before{
+ content:"";position:absolute;left:60px;top:50%;
+ width:70px;height:70px;border-radius:50%;
+ background:#fff;transform:translateY(-50%)
+}
+.flag::after{
+ content:"";position:absolute;left:80px;top:50%;
+ width:60px;height:60px;border-radius:50%;
+ background:#e11d2e;transform:translateY(-50%)
+}
+.star{
+ position:absolute;left:140px;top:50%;transform:translateY(-50%) rotate(20deg);
+ font-size:44px;color:#fff
+}
+
+header h1{font-size:3.5rem;margin:0;font-weight:900;letter-spacing:1px}
+header p{color:var(--muted);font-size:1.15rem;margin-top:14px}
+
+main{max-width:1200px;margin:auto;padding:70px 24px}
+
+.section{
+ background:linear-gradient(180deg,var(--panel),#0a0c12);
+ border:1px solid var(--line);
+ border-radius:30px;padding:40px;margin-bottom:60px;
+ box-shadow:0 30px 90px rgba(0,0,0,.6)
+}
+.section h2{margin-top:0;font-size:2rem;color:var(--red2)}
+.section p{color:var(--muted);font-size:1.05rem;line-height:1.6}
+
+.logo{
+ width:180px;height:180px;margin:0 auto 30px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#ff4d4d,#8b0f1a);
+ display:flex;align-items:center;justify-content:center;
+ font-size:3rem;font-weight:900;box-shadow:0 0 80px rgba(225,29,46,.6)
+}
+
+.buttons{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.button{
+ padding:16px 26px;border-radius:16px;
+ background:linear-gradient(135deg,var(--red),var(--red2));
+ color:#fff;text-decoration:none;font-weight:800;
+ box-shadow:0 20px 50px rgba(225,29,46,.5);
+ transition:.25s
+}
+.button:hover{transform:translateY(-4px);box-shadow:0 30px 80px rgba(225,29,46,.7)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.card{
+ background:#0b0d14;border:1px solid var(--line);
+ border-radius:22px;padding:26px;text-align:center
+}
+.card h3{margin:10px 0;color:var(--red2)}
+.card p{color:var(--muted)}
+
+footer{
+ padding:30px;text-align:center;color:var(--muted);
+ border-top:1px solid var(--line)
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="flag">
+    <div class="star">★</div>
+  </div>
+  <h1>TROPA DA TURQUIA</h1>
+  <p>União • Força • Respeito</p>
+</header>
+
+<main>
+  <section class="section">
+    <div class="logo">TT</div>
+    <h2>🔥 Sobre a Tropa</h2>
+    <p>
+      A <strong>Tropa da Turquia</strong> é uma comunidade unida, focada em amizade,
+      respeito e presença forte nos jogos e redes. Aqui ninguém anda sozinho.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>⚔️ Nossa Base</h2>
+    <div class="grid">
+      <div class="card"><h3>Disciplina</h3><p>Respeito acima de tudo</p></div>
+      <div class="card"><h3>União</h3><p>Todos pela tropa</p></div>
+      <div class="card"><h3>Presença</h3><p>Sempre ativo</p></div>
+    </div>
+  </section>
+
+  <section class="section" style="text-align:center">
+    <h2>📲 Entre no Grupo</h2>
+    <p>Clique abaixo para entrar no grupo oficial da Tropa da Turquia no WhatsApp.</p>
+    <div class="buttons">
+      <a class="button" href="https://chat.whatsapp.com/I682KWw0THt9WqzUllvyO8">Entrar no Grupo do WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Tropa da Turquia © 2026 — Site Oficial
+</footer>
+</body>
+</html>
